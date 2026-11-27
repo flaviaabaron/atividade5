@@ -2,9 +2,9 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
-st.set_page_config(page_title='dashcovid2', layout='wide')
-
 df = pd.read_csv('WHO_time_series.csv')
+
+st.set_page_config(page_title='dashcovid2', layout='wide')
 
 st.title('Dashcovid 2 : Teste')
 
